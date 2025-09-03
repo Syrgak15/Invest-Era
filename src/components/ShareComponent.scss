@@ -1,0 +1,120 @@
+.shareholders-card {
+  padding: 16px;
+  .title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .content {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .table-wrapper {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .chart-wrapper {
+    flex: 1;
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.095);
+  }
+
+  .update-date {
+    font-size: 12px;
+    color: #999;
+    margin-top: 8px;
+  }
+
+  .ant-table-thead > tr > th {
+    background: #0c1a39;
+    color: #fff;
+  }
+
+  .recharts-legend-wrapper li{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.095) !important;
+    width: 195px;
+    padding-bottom: 5px;
+  }
+  .recharts-default-legend {
+    max-width: 230px;
+  }
+  .recharts-legend-item-text {
+    color: rgba(0, 0, 0, 0.5) !important;
+  }
+
+  .recharts-surface {
+    margin: 0 10px !important;
+  }
+
+  .recharts-surface:focus {
+    outline: none;
+    border: none;
+  }
+  .recharts-legend-wrapper {
+    margin-right: 5px !important;
+  }
+
+  @media (min-width: 320px) and (max-width: 425px) {
+    .content {
+      flex-direction: column;
+    }
+
+    .table-wrapper,
+    .chart-wrapper {
+      width: -webkit-fill-available;
+    }
+
+    .recharts-responsive-container {
+      width: 100%;
+      margin: 0 auto
+    }
+    .recharts-legend-wrapper {
+      position: static !important;
+    }
+    .recharts-wrapper {
+      display: flex;
+      flex-direction: column-reverse;
+      padding-left: 32px;
+    }
+  }
+}
+
+@media  (min-width: 425px) and (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .table-wrapper,
+  .chart-wrapper {
+    width: -webkit-fill-available;
+  }
+
+  .recharts-responsive-container {
+    width: 100%;
+    margin: 0 auto
+  }
+  .recharts-legend-wrapper {
+    position: absolute !important;
+    right: 30px;
+  }
+  .recharts-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    padding-right: 0;
+  }
+}
+
+@media (width > 1024px) {
+  .shareholders-card {
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+}

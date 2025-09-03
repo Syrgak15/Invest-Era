@@ -11,12 +11,17 @@
     "@types/node": "^16.18.126",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.9",
+    "antd": "^5.27.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "react-scripts": "5.0.1",
+    "react-responsive": "^10.0.1",
+    "react-scripts": "^5.0.1",
+    "recharts": "^3.1.2",
+    "scss": "^0.2.4",
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
+  "proxy": "https://stage.invest-era.ru",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
@@ -40,5 +45,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@types/react-responsive": "^9.0.0",
+    "html-webpack-plugin": "^5.6.4",
+    "sass": "^1.92.0",
+    "webpack-cli": "^6.0.1"
   }
 }
